@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.vite-cache/
+*.tsbuildinfo
+build/
+release/
+evidence/
+native/build/
+native/evidence/
+tools/
+.toolchain/
+.env
+.env.*
+*.log
